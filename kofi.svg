@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <mask id="cup">
+    <rect width="512" height="512" rx="48" fill="#fff"/>
+    <g transform="translate(256 256) scale(1.12) translate(-256 -256)">
+      <path d="M76 140h256v160a72 72 0 0 1-72 72H148a72 72 0 0 1-72-72z" fill="#000"/>
+      <path d="M332 178h30a52 52 0 0 1 0 104h-30" fill="none" stroke="#000" stroke-width="36"/>
+      <path transform="translate(149 209) scale(1.1)" d="M50 90L12 52C-4 34 8 6 30 8c10 1 16 7 20 14 4-7 10-13 20-14 22-2 34 26 18 44z" fill="#fff"/>
+    </g>
+  </mask>
+  <rect width="512" height="512" fill="#d2d53f" mask="url(#cup)"/>
+</svg>
